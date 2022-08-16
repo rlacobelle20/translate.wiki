@@ -1,0 +1,3 @@
+- be able to translate word to specific language to google translate or specified dictionary cite
+- chrome extension
+- learn how to use javascript better
